@@ -24,6 +24,18 @@
 
 # uace-pml
 
+<div align="center">
+
+<a href="https://github.com/rtynbirf/uace-pml"><img src="banner.png" width="100%" alt="uace-pml — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# uace-pml
+
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-pml@main/.github/social-preview.png" alt="uace-pml" width="100%"></p>
 
 <div align="center">
