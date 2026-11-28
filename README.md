@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-pml@main/banner.png" alt="uace-pml — Universal AI Chat Exporter: Evidence First" width="100%">
+
+<a href="https://github.com/rtynbirf/uace-pml"><img src="banner.png" width="100%" alt="uace-pml — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
 </div>
 
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
@@ -12,13 +14,25 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-pml@main/revo-page.svg" width="100%" alt="РЕВО-паспорт страницы uace-pml: строение файлов, лексикон, числа — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы uace-pml №56 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 324 | 54 | 50 | 2026-11-18 | 1 |
+| 334 | 54 | 1 | 2026-11-28 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# uace-pml
+
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-pml@main/.github/social-preview.png" alt="uace-pml" width="100%"></p>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-pml@main/banner.png" alt="uace-pml — Universal AI Chat Exporter: Evidence First" width="100%">
+</div>
+
+
+
+
 
 
 
