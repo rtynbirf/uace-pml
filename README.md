@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/uace-pml"><img src="banner.png" width="100%" alt="uace-pml — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/uace-pml@main/repo-muse.svg" width="100%" alt="Муза uace-pml: мастерская ПЕРФОКАРТА, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 334 | 54 | 81 | 2026-11-28 | 1 |
+| 339 | 57 | 95 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# uace-pml
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/uace-pml"><img src="banner.png" width="100%" alt="uace-pml — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # uace-pml
 
