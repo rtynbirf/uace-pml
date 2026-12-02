@@ -15,7 +15,7 @@ on:
       - "scripts/v29/**"
       - ".github/workflows/contracts.yml"
   schedule:
-    - cron: "23 2 * * *" # ежедневный дозор доменов
+    - cron: "55 5 * * *" # ежедневный дозор доменов
   workflow_dispatch:
 
 jobs:

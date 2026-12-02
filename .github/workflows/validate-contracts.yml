@@ -19,7 +19,7 @@ on:
       - "scripts/v29/**"
       - ".github/workflows/validate-contracts.yml"
   schedule:
-    - cron: "37 3 * * *" # ежедневный дозор доменов (python-гейт)
+    - cron: "59 5 * * *" # ежедневный дозор доменов (python-гейт)
   workflow_dispatch:
 
 jobs:
